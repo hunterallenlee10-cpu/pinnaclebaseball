@@ -120,10 +120,11 @@ export function SiteFooter() {
           </p>
         </div>
         <p className="mt-3 text-xs text-haze">
-          Website by{" "}
-          <a href="https://www.leeenterprisesunlimited.com/" target="_blank" rel="noopener" className="transition-colors hover:text-chalk">
+          Built and operated by{" "}
+          <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" className="underline underline-offset-4 transition-colors hover:text-chalk">
             Lee Enterprises Unlimited
           </a>
+          .
         </p>
       </Container>
     </footer>
